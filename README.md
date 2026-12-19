@@ -1,6 +1,6 @@
-# The Algo Gate — Project Submissions
+# The Algo Aate — Project Submissions
 
-Welcome! This repository is where students submit their weekly assignments and projects for **The Algo Gate**.
+Welcome! This repository is where students submit their weekly assignments and projects for **The Algo Aate**.
 
 ## 📁 How it's organised
 
