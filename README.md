@@ -1,6 +1,6 @@
-# The Algo Aate — Project Submissions
+# The Algo Ate — Project Submissions
 
-Welcome! This repository is where students submit their weekly assignments and projects for **The Algo Aate**.
+Welcome! This repository is where students submit their weekly assignments and projects for **The Algo Ate**.
 
 ## 📁 How it's organised
 
